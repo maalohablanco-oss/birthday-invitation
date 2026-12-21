@@ -6,7 +6,7 @@
 <title>Birthday Invitation Maker</title>
 <meta name="claude:search" content="An electronic birthday party invitation maker for beginner English learners. Students pick a card design from a gallery of themes, type a guest's name and their own, choose their birthday and age, set the party date, time and place, and pick activities and ready-made invitation messages with optional Traditional Chinese hints. The invitation builds live on the chosen background and earns stars as each step is finished, like a party e-invite designer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Fredoka:wght@600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Fredoka:wght@600;700&family=Press+Start+2P&family=Patrick+Hand&family=Pacifico&family=Bangers&family=Baloo+2:wght@500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: cheerful party, simple words, big friendly letters for 12–14 year olds.
    IDEA: a real party invitation printed on a themed card the student picks from a gallery.
@@ -18,7 +18,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Andika,Arial,"Microsoft JhengHei",sans-serif;overflow-x:clip}
 h1,h2{font-family:Fredoka,Arial,sans-serif;line-height:1.05;text-wrap:balance}
-.band{padding:clamp(20px,3vw,40px) max(4vw,14px)}
+.band{padding:clamp(14px,2.4vw,32px) max(3vw,12px)}
 button,input,select{font:inherit;font-size:16px}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -28,14 +28,14 @@ button,input,select{font:inherit;font-size:16px}
 
 <style>
 .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;max-width:1180px;margin:0 auto 14px}
-.top h1{font-size:clamp(28px,4vw,42px);margin:0}
+.top h1{font-size:clamp(24px,3.2vw,36px);margin:0}
 .stars{display:flex;gap:4px;font-size:30px;color:#c3cfd8}
 .stars span.on{color:var(--gold);animation:pop .4s}
 @keyframes pop{50%{transform:scale(1.4)}}
 .zh{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--muted)}
 .zh input{width:22px;height:22px}
 .wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(16px,3vw,36px);align-items:start}
-@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:699px){.wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div class="band">
 <header class="top">
@@ -48,23 +48,23 @@ button,input,select{font:inherit;font-size:16px}
 
 <style>
 .stage{position:sticky;top:12px}
-@media(max-width:860px){.stage{position:static}}
+@media(max-width:699px){.stage{position:static}}
 .card{position:relative;width:min(100%,440px);margin:0 auto;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -18px rgba(0,0,0,.5);container-type:inline-size;background:#fff}
 .bgl,.bgl>svg,.bgl>img{position:absolute;inset:0;width:100%;height:100%;display:block}
 .bgl>img{object-fit:cover}
-.safe{--k:1;position:absolute;overflow:hidden;display:flex;flex-direction:column;justify-content:center;text-align:center;color:var(--cink)}
-.inv{font-family:var(--tf,Fredoka),Arial,sans-serif;font-size:calc(var(--k)*8.4cqw);line-height:1.05;color:var(--cacc)}
+.safe{--k:1;font-family:var(--bf,Andika),Arial,"Microsoft JhengHei",sans-serif;position:absolute;overflow:hidden;display:flex;flex-direction:column;justify-content:center;text-align:center;color:var(--cink)}
+.inv{font-family:var(--tf,Fredoka),Arial,"Microsoft JhengHei",sans-serif;font-size:calc(var(--k)*8.4cqw);line-height:1.05;color:var(--cacc)}
 .zhl{font-size:calc(var(--k)*2.9cqw);opacity:.85}
-.to{font-family:Fredoka,Arial,sans-serif;font-size:calc(var(--k)*5.2cqw);margin-top:calc(var(--k)*1.4cqw);overflow-wrap:anywhere}
+.to{font-size:calc(var(--k)*3.5cqw);line-height:1.35;margin-top:calc(var(--k)*1.4cqw);overflow-wrap:anywhere}
 .lead{font-size:calc(var(--k)*3.7cqw);font-weight:700;margin:calc(var(--k)*.6cqw) 0 calc(var(--k)*1.6cqw)}
 .safe.boxed{background:rgba(255,255,255,.82);border-radius:16px;padding:2.5cqw}
 .facts,.party{color:#1b2733;background:rgba(255,255,255,.7);border-radius:12px;padding:calc(var(--k)*1.4cqw) calc(var(--k)*2.4cqw);margin-bottom:calc(var(--k)*1.6cqw);font-size:calc(var(--k)*3.5cqw);line-height:1.35}
 .party{text-align:left;border:2px dashed var(--cacc)}
-.facts b,.party b{color:var(--cacc)}
+.facts b,.party b,.to b,.from b{color:var(--cacc)}
 .msgs{list-style:none;padding:0;margin:0;font-size:calc(var(--k)*3.5cqw);line-height:1.3}
 .msgs li{margin:calc(var(--k)*.8cqw) 0}
 .msgs small{display:block;font-size:calc(var(--k)*2.8cqw);opacity:.8}
-.from{font-family:Fredoka,Arial,sans-serif;font-size:calc(var(--k)*4.6cqw);margin-top:calc(var(--k)*1.2cqw);overflow-wrap:anywhere}
+.from{font-size:calc(var(--k)*3.5cqw);line-height:1.35;margin-top:calc(var(--k)*1.2cqw);overflow-wrap:anywhere}
 .empty{font-style:italic;opacity:.65}
 .cardbar{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;justify-content:center}
 .btn{min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;font-weight:700}
@@ -75,7 +75,6 @@ button,input,select{font:inherit;font-size:16px}
 #stk{position:absolute;inset:0;pointer-events:none}
 .sk{position:absolute;transform:translate(-50%,-50%);line-height:1;cursor:grab;user-select:none;touch-action:none;pointer-events:auto;border-radius:10px;padding:2px}
 .sk.sel{outline:3px dashed #ff5a5f;outline-offset:2px}
-.card:not(.custom) #draw,.card:not(.custom) #stk{display:none}
 </style>
 <section class="stage" aria-label="Your invitation">
   <div class="card" id="card">
@@ -94,12 +93,10 @@ button,input,select{font:inherit;font-size:16px}
     <div id="stk"></div>
   </div>
   <div class="cardbar">
-    <button class="btn main" id="party">🎉 Party time!</button>
-    <button class="btn" id="copy">Copy my invitation words</button>
-    <button class="btn" id="surprise">Surprise me</button>
+    <button class="btn main" id="save">💾 Save my invitation</button>
     <button class="btn" id="reset">Start again</button>
   </div>
-  <p class="note" id="status">Finish all 5 steps to win 5 stars. Then take a screenshot of your invitation to send it.</p>
+  <p class="note" id="status">Finish all 5 steps to win 5 stars. Then click 💾 Save my invitation.</p>
 </section>
 
 <style>
@@ -127,6 +124,65 @@ input[type=text],select{min-height:44px;width:100%;padding:8px 12px;border-radiu
 .tp[aria-pressed=true]{border-color:var(--accent);background:light-dark(#ffe9ea,#4a2328)}
 .say{margin:10px 0 0;padding:8px 12px;border-radius:12px;background:light-dark(#fff6d8,#3a3118);font-size:16px}
 body.nozh .zhx{display:none}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0 12px;position:sticky;top:0;z-index:5;background:var(--panel);padding:6px 0}
+.tab{min-height:54px;border-radius:14px;border:2px solid var(--line);background:light-dark(#f7fbfd,#10202b);color:var(--ink);font-weight:700;font-size:16px;cursor:pointer;line-height:1.15;padding:4px}
+.tab small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+.tab[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.tab[aria-selected=true] small{color:#fff}
+.tabp[hidden]{display:none}
+.skbar{display:flex;flex-wrap:wrap;gap:8px}
+.skbar .btn{flex:1 1 auto;font-size:15px}
+.tipnext{margin-top:12px;font-size:15px}
+button,a,.chip,.sk{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+/* iPad: keep card and steps side by side in landscape and portrait */
+@media(max-width:860px) and (min-width:700px){.wrap{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)!important}.stage{position:sticky!important}}
+.card{width:min(100%,440px,calc((100dvh - 210px)*.667))}
+.fin{text-align:center}
+.bigstars{font-size:46px;color:var(--gold);letter-spacing:6px;line-height:1}
+.bigstars span{display:inline-block;animation:starpop .5s both}
+.bigstars span:nth-child(2){animation-delay:.12s}.bigstars span:nth-child(3){animation-delay:.24s}.bigstars span:nth-child(4){animation-delay:.36s}.bigstars span:nth-child(5){animation-delay:.48s}
+@keyframes starpop{from{opacity:0;transform:scale(.3) rotate(-40deg)}60%{transform:scale(1.3)}}
+.fint{display:block!important;font-size:32px!important;margin:10px 0 4px!important;color:#d6336c}
+.praise{font-size:22px;font-weight:700;color:#e8590c;margin:0 0 2px}
+.praisez{display:block;font-size:17px;color:var(--muted);margin:0 0 10px}
+.finm{font-size:20px;font-weight:700;margin:0}
+.finz{display:block;font-size:17px;margin:2px 0 10px;color:var(--muted)}
+.finmsg{color:var(--muted);margin:0 0 10px}
+#finImg{display:block;width:min(100%,380px);margin:0 auto 14px;border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+#finImg[hidden]{display:none}
+#next[hidden]{display:none}
+.dot.star{color:var(--gold);font-size:18px}
+.fontbox{margin-top:14px;padding-top:4px;border-top:2px dashed var(--line)}
+#fonts .chip{min-width:110px;text-align:center}
+#fonts .chip .smp{display:block;font-size:20px;line-height:1.2;white-space:nowrap}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(10,20,30,.6);display:grid;place-items:center;padding:16px}
+.modal[hidden]{display:none}
+.mbox{background:var(--panel);color:var(--ink);border-radius:20px;padding:18px;width:min(100%,520px);max-height:94vh;overflow:auto;text-align:center}
+.mbox h2{font-size:22px;margin:0 0 8px}
+.mmsg{margin:0 0 10px;color:var(--muted)}
+#saveImg{display:block;width:min(100%,360px);margin:0 auto 12px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#saveImg[hidden]{display:none}
+.mbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.mbar a.btn{text-decoration:none;display:inline-flex;align-items:center}
+.mbar a[hidden]{display:none}
+.mtip{font-size:14px;color:var(--muted);margin:12px 0 0;line-height:1.5}
+.fld{flex:1 1 110px;display:grid;gap:4px;align-content:start}
+.fld label{font-size:15px}
+.fld input.ok{border-color:#2a9d8f}.fld input.bad{border-color:#e8590c}
+.from small{display:block;font-size:calc(var(--k)*3cqw);opacity:.8}
+.wtop{font-size:18px;padding:4px 2px}
+.wtop .bar{display:block;height:10px;border-radius:99px;background:var(--line);margin-top:8px;overflow:hidden}
+.wtop .pct{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.wtop .bar span{display:block;height:100%;background:#2a9d8f;border-radius:99px;transition:width .4s}
+.wnav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.wnav .btn{min-width:120px;font-size:17px}
+.wnav .btn:disabled{opacity:.4;cursor:default}
+.dots{display:flex;gap:6px}
+.dot{width:38px;height:38px;border-radius:50%;border:2px solid var(--line);background:var(--panel);color:var(--ink);font-weight:700;cursor:pointer}
+.dot.ok{background:#2a9d8f;border-color:#2a9d8f;color:#fff}
+.dot.cur{border-color:var(--accent);box-shadow:0 0 0 3px light-dark(#ffd3d4,#5a2a2e)}
+.dot:disabled{opacity:.45;cursor:default}
+.hint{margin:0;font-size:15px;min-height:1.3em}.hint.bad{color:#c2410c}.hint.ok{color:#1f7a5c;font-weight:700}
 .qa{margin-top:12px;padding:12px 14px;border-radius:14px;background:light-dark(#fff6d8,#3a3118)}
 .q{margin:0 0 6px;font-weight:700;font-size:17px}.q i{font-style:normal;font-weight:400;color:var(--muted);font-size:15px}
 .frame{margin:0;font-size:19px;line-height:2.2}
@@ -156,62 +212,36 @@ input.blank.ok{border-bottom-color:#2a9d8f}input.blank.bad{border-bottom-color:#
 #stks .chip{font-size:26px;padding:4px 10px;min-width:48px;text-align:center}
 #pen[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
 </style>
+<div class="modal" id="saveBox" hidden role="dialog" aria-modal="true" aria-labelledby="saveT">
+  <div class="mbox">
+    <h2 id="saveT">💾 Save my invitation 儲存我的邀請卡</h2>
+    <p class="mmsg" id="saveMsg">Making your picture… 製作圖片中…</p>
+    <img id="saveImg" alt="My birthday invitation" hidden>
+    <div class="mbar">
+      <a class="btn main" id="saveDl" download="my-birthday-invitation.png" hidden>⬇️ Download picture 下載圖片</a>
+      <button class="btn" id="saveX">Close 關閉</button>
+    </div>
+    <p class="mtip"><b>On a phone or tablet:</b> press and hold the picture, then choose <b>Save image</b> / <b>加入照片</b>.<br><b>On a computer:</b> click <b>Download picture</b>, or right-click the picture and choose <b>Save image as…</b></p>
+  </div>
+</div>
+
 <section class="quest" aria-label="Invitation steps">
-  <div class="step" id="s1">
-    <h2><span class="num">1</span>Choose your card design</h2>
-    <p class="ask">Pick the design you like best. <i class="zhx">選一個你最喜歡的卡片設計。</i></p>
-    <div class="gal" id="gal"></div>
-    <div class="studio" id="studio" hidden>
-      <h3>✏️ My design studio <span class="zhx">我的設計工作室</span></h3>
-      <p class="sub">Background colour 背景顏色</p>
-      <div class="sws" id="cbg"></div>
-      <p class="sub">Pattern 圖案</p>
-      <div class="chips" id="cpat"></div>
-      <p class="sub">Pattern colour 圖案顏色</p>
-      <div class="sws" id="cpc"></div>
-      <p class="sub">Border 邊框</p>
-      <div class="chips" id="cbd"></div>
-      <p class="sub">Border colour 邊框顏色</p>
-      <div class="sws" id="cbc"></div>
-      <p class="sub">Title colour 標題顏色</p>
-      <div class="sws" id="ctc"></div>
-      <label class="tick"><input type="checkbox" id="cpanel" checked> White box behind the words <span class="zhx">文字後面加白色底</span></label>
-      <p class="sub">My own picture 用自己的圖片</p>
-      <div class="row" style="align-items:center">
-        <label class="btn filebtn">📷 Choose a picture<input type="file" id="cimg" accept="image/*"></label>
-        <button class="btn" id="cimgx" hidden>Remove picture</button>
-      </div>
-      <p class="ask" style="margin-top:6px">A photo or a drawing you made. <span class="zhx">可以用照片或自己畫的圖。</span></p>
-      <p class="sub">Picture stickers 圖片貼紙</p>
-      <div class="pgrid" id="pstks"></div>
-      <p class="sub">Emoji stickers 表情貼紙</p>
-      <div class="chips" id="stks"></div>
-      <p class="ask" style="margin-top:6px">Tap a sticker to add it. Drag it on the card to move it. <span class="zhx">點一下加入貼紙，在卡片上拖曳移動。</span></p>
-      <div class="row">
-        <button class="btn" id="skb">➕ Bigger</button><button class="btn" id="sks">➖ Smaller</button><button class="btn" id="skd">🗑️ Delete sticker</button>
-      </div>
-      <p class="sub">Draw 畫畫</p>
-      <div class="row" style="align-items:center">
-        <button class="btn" id="pen" aria-pressed="false">🖍️ Draw on my card: OFF</button>
-        <button class="btn" id="undo">↩️ Undo</button>
-        <button class="btn" id="clr">Clear drawing</button>
-      </div>
-      <div class="sws" id="pcol" style="margin-top:8px"></div>
-      <div class="chips" id="psz" style="margin-top:8px"></div>
-    </div>
-  </div>
-
-  <div class="step" id="s2">
-    <h2><span class="num">2</span>Who is it for?</h2>
-    <p class="ask">Write your guest's name and your name. <i class="zhx">寫上客人和你的名字。</i></p>
+  <div class="wtop" id="wtop" aria-live="polite"></div>
+  <div class="step" id="st1">
+    <h2><span class="num">1</span>Who is it for?</h2>
+    <p class="ask">Fill in all 4 boxes. You need all of them to go on. <i class="zhx">四個格子都要填好才能繼續。</i></p>
+    <p class="sub" style="margin-top:4px">To 給誰</p>
+    <div class="fld"><label for="to">Your guest’s English name 客人的英文名字</label><input type="text" id="to" maxlength="18" placeholder="e.g. Amy" autocomplete="off"><p class="fb" id="fbTo" aria-live="polite"></p></div>
+    <p class="sub">From 寄件人（你）</p>
     <div class="row">
-      <label>To (guest) 客人 <input type="text" id="to" maxlength="18" placeholder="e.g. Amy"></label>
-      <label>From (me) 我 <input type="text" id="from" maxlength="18" placeholder="e.g. Ben"></label>
+      <div class="fld" style="flex:2 1 160px"><label for="from">My English name 我的英文名字</label><input type="text" id="from" maxlength="18" placeholder="e.g. Ben" autocomplete="off"><p class="fb" id="fbFrom" aria-live="polite"></p></div>
+      <div class="fld"><label for="cls">My class 班級</label><input type="text" id="cls" maxlength="3" placeholder="e.g. 701" inputmode="numeric" autocomplete="off"><p class="fb" id="fbCls" aria-live="polite"></p></div>
+      <div class="fld"><label for="no">My number 座號</label><input type="text" id="no" maxlength="2" placeholder="e.g. 10" inputmode="numeric" autocomplete="off"><p class="fb" id="fbNo" aria-live="polite"></p></div>
     </div>
   </div>
 
-  <div class="step" id="s3">
-    <h2><span class="num">3</span>About my birthday</h2>
+  <div class="step" id="st2">
+    <h2><span class="num">2</span>About my birthday</h2>
     <p class="ask">Answer the questions about YOU. Type the missing words. <i class="zhx">回答關於你自己的問題，把空格填好。</i></p>
     <div class="qa">
       <p class="q">💬 When is your birthday? <i class="zhx">你的生日是什麼時候？</i></p>
@@ -229,8 +259,8 @@ input.blank.ok{border-bottom-color:#2a9d8f}input.blank.bad{border-bottom-color:#
     </div>
   </div>
 
-  <div class="step" id="s4">
-    <h2><span class="num">4</span>Party date, time and place</h2>
+  <div class="step" id="st3">
+    <h2><span class="num">3</span>Party date, time and place</h2>
     <p class="ask">When and where is the party? <i class="zhx">派對在什麼時候、什麼地方？</i></p>
     <div class="row">
       <label>Party month <select id="pmonth"></select></label>
@@ -241,14 +271,104 @@ input.blank.ok{border-bottom-color:#2a9d8f}input.blank.bad{border-bottom-color:#
     <div class="chips" id="places"></div>
   </div>
 
-  <div class="step" id="s5">
-    <h2><span class="num">5</span>Party fun and messages</h2>
+  <div class="step" id="st4">
+    <h2><span class="num">4</span>Party fun and messages</h2>
     <p class="ask">Pick 1–3 activities and 1–2 messages. <i class="zhx">選一到三個派對活動和一到兩句邀請的話。</i></p>
     <p class="sub" style="margin-top:0">Activities 活動</p>
     <div class="chips" id="acts"></div>
     <p class="sub">Messages 邀請的話</p>
     <div class="chips" id="msgs"></div>
   </div>
+  <div class="step" id="st5">
+    <h2><span class="num">5</span>Make it pretty!</h2>
+    <p class="ask">Choose a design, then add words style, stickers or drawings. <i class="zhx">選一個設計，再加上字體、貼紙或畫畫。</i></p>
+    <div class="tabs" role="tablist" aria-label="Design tools">
+      <button class="tab" role="tab" data-tab="design" aria-selected="true">🎨 Design<small>設計</small></button>
+      <button class="tab" role="tab" data-tab="words" aria-selected="false">🔤 Words<small>文字</small></button>
+      <button class="tab" role="tab" data-tab="stickers" aria-selected="false">⭐ Stickers<small>貼紙</small></button>
+      <button class="tab" role="tab" data-tab="draw" aria-selected="false">🖍️ Draw<small>畫畫</small></button>
+    </div>
+
+    <div class="tabp" id="tab-design" role="tabpanel">
+      <div class="gal" id="gal"></div>
+      <div class="studio" id="studio" hidden>
+        <h3>✏️ My design studio <span class="zhx">我的設計工作室</span></h3>
+        <p class="sub">Background colour 背景顏色</p>
+        <div class="sws" id="cbg"></div>
+        <p class="sub">Pattern 圖案</p>
+        <div class="chips" id="cpat"></div>
+        <p class="sub">Pattern colour 圖案顏色</p>
+        <div class="sws" id="cpc"></div>
+        <p class="sub">Border 邊框</p>
+        <div class="chips" id="cbd"></div>
+        <p class="sub">Border colour 邊框顏色</p>
+        <div class="sws" id="cbc"></div>
+        <p class="sub">Title colour 標題顏色</p>
+        <div class="sws" id="ctc"></div>
+        <label class="tick"><input type="checkbox" id="cpanel" checked> White box behind the words <span class="zhx">文字後面加白色底</span></label>
+        <p class="sub">My own picture 用自己的圖片</p>
+        <div class="row" style="align-items:center">
+          <label class="btn filebtn">📷 Choose a picture<input type="file" id="cimg" accept="image/*"></label>
+          <button class="btn" id="cimgx" hidden>Remove picture</button>
+        </div>
+        <p class="ask" style="margin-top:6px">A photo or a drawing you made. <span class="zhx">可以用照片或自己畫的圖。</span></p>
+      </div>
+      <p class="ask tipnext">Next: add stickers in <b>⭐ Stickers</b>! <span class="zhx">接著到「⭐ Stickers」加貼紙！</span></p>
+    </div>
+
+    <div class="tabp" id="tab-words" role="tabpanel" hidden>
+      <p class="sub" style="margin-top:0">Font style 字體</p>
+      <div class="chips" id="fonts"></div>
+      <p class="sub">Font size 字的大小</p>
+      <div class="chips" id="fsizes"></div>
+    </div>
+
+    <div class="tabp" id="tab-stickers" role="tabpanel" hidden>
+      <p class="ask" style="margin:0 0 8px">Tap a sticker to add it. Drag it on the card to move it. <span class="zhx">點一下加入貼紙，在卡片上拖曳移動。</span></p>
+      <div class="skbar">
+        <button class="btn" id="skb">➕ Bigger 變大</button><button class="btn" id="sks">➖ Smaller 變小</button><button class="btn" id="skd">🗑️ Delete 刪除</button><button class="btn" id="ska">Clear all 全部清除</button>
+      </div>
+      <p class="sub">Picture stickers 圖片貼紙</p>
+      <div class="pgrid" id="pstks"></div>
+      <p class="sub">Emoji stickers 表情貼紙</p>
+      <div class="chips" id="stks"></div>
+    </div>
+
+    <div class="tabp" id="tab-draw" role="tabpanel" hidden>
+      <div class="row" style="align-items:center">
+        <button class="btn" id="pen" aria-pressed="false">🖍️ Draw on my card: OFF</button>
+        <button class="btn" id="undo">↩️ Undo 復原</button>
+        <button class="btn" id="clr">Clear drawing 清除</button>
+      </div>
+      <p class="sub">Pen colour 筆的顏色</p>
+      <div class="sws" id="pcol"></div>
+      <p class="sub">Pen size 筆的粗細</p>
+      <div class="chips" id="psz"></div>
+      <p class="ask" style="margin-top:8px">Turn the pen ON, then draw on the card with your finger. <span class="zhx">打開畫筆，用手指在卡片上畫。</span></p>
+    </div>
+  </div>
+
+  <div class="step" id="st6" hidden>
+    <div class="fin">
+      <div class="bigstars" aria-label="Five stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <h2 class="fint" id="finT">🎉 Congratulations!</h2>
+      <p class="praise" id="praise"></p>
+      <p class="praisez zhx" id="praiseZ"></p>
+      <p class="finm">You have done the task well. You got five stars!</p>
+      <p class="finz zhx">恭喜你！你完成得很好，得到五顆星！</p>
+      <p class="finmsg" id="finMsg">Making your invitation picture… 製作圖片中…</p>
+      <img id="finImg" alt="My finished birthday invitation" hidden>
+      <div class="mbar"><a class="btn main" id="finDl" href="#" hidden>💾 Save my invitation 儲存邀請卡</a></div>
+      <p class="mtip"><b>On a phone or tablet:</b> press and hold the picture, then choose <b>Save image</b> / <b>加入照片</b>.<br><b>On a computer:</b> click <b>Save my invitation</b>.</p>
+      <p class="mtip">Want to change something? Tap <b>⬅ Back</b>. 想修改嗎？按「⬅ Back」。</p>
+    </div>
+  </div>
+  <div class="wnav">
+    <button class="btn" id="back">⬅ Back</button>
+    <div class="dots" id="dots"></div>
+    <button class="btn main" id="next">Next ➜</button>
+  </div>
+  <p class="hint" id="hint" aria-live="polite"></p>
 </section>
 </div>
 </div>
@@ -328,7 +448,7 @@ const bdSvg=()=>C.bd==="none"?"":C.bd==="double"?`<rect x="12" y="12" width="376
 DESIGNS.push({id:"custom",name:"My own design",zh:"自己設計",custom:true,safe:[9,9,9,9],svg:()=>`<rect width="400" height="600" fill="${C.bg}"/>`+patSvg()+bdSvg()});
 const thumbCustom=`<svg viewBox="0 0 400 600" aria-hidden="true"><rect width="400" height="600" fill="#ffffff"/><rect x="20" y="20" width="360" height="560" rx="24" fill="none" stroke="#ff5a5f" stroke-width="10" stroke-dasharray="30 20"/><path d="M200 220V380M120 300H280" stroke="#ff5a5f" stroke-width="28" stroke-linecap="round"/></svg>`;
 
-const fresh=()=>({design:null,to:"",from:"",m:11,d:5,age:null,pm:11,pd:5,pdTouched:false,time:null,place:null,acts:[],msgs:[],touched2:false});
+const fresh=()=>({font:0,fsize:1,design:null,to:"",from:"",cls:"",no:"",m:11,d:5,age:null,pm:11,pd:5,pdTouched:false,time:null,place:null,acts:[],msgs:[],touched2:false});
 let st=fresh();
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const dateTxt=(m,d)=>`the ${ORD[d-1]} of ${MONTHS[m][0]}`;
@@ -367,7 +487,7 @@ const renderChoices=()=>{
   $("acts").innerHTML=ACTS.map((p,i)=>chip("act",i,p[0],p[1],st.acts.includes(i))).join("");
   $("msgs").innerHTML=MSGS.map((p,i)=>chip("msg",i,p[0],p[1],st.msgs.includes(i))).join("");
   document.querySelectorAll(".tp").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.i===st.design)));
-  renderStudio();renderStk();
+  renderStudio();renderStk();renderFonts();
 };
 
 let shown=-1;
@@ -378,18 +498,25 @@ const setDesign=()=>{
   c.style.aspectRatio=d.ar||"2/3";$("bgl").innerHTML=art(d);
   Object.assign(s.style,{top:sf[0]+"%",right:sf[1]+"%",bottom:sf[2]+"%",left:sf[3]+"%"});
   const ink=cu?(C.panel||C.img||lum(C.bg)>.5?"#1b2733":"#ffffff"):d.ink;
-  c.style.setProperty("--cink",ink);c.style.setProperty("--cacc",cu?C.tc:d.acc);c.style.setProperty("--tf",d.font||"Fredoka");
+  c.style.setProperty("--cink",ink);c.style.setProperty("--cacc",cu?C.tc:d.acc);
   c.classList.toggle("custom",cu);s.classList.toggle("boxed",cu&&C.panel);$("studio").hidden=!cu;
-  if(cu)requestAnimationFrame(sizeCanvas);
+  requestAnimationFrame(sizeCanvas);
 };
-const fit=()=>{const s=$("safe");let k=1;s.style.setProperty("--k",k);while(s.scrollHeight>s.clientHeight+1&&k>.5){k-=.04;s.style.setProperty("--k",k.toFixed(2))}};
+const FONTS=[["Design’s own","設計原本的",null],["Round","圓圓的","'Fredoka'"],["Simple","簡單的","'Andika'"],["Handwriting","手寫","'Patrick Hand'"],["Fancy","花俏的","'Pacifico'"],["Comic","漫畫","'Bangers'"],["Bubbly","可愛","'Baloo 2'"],["Pixel","像素","'Press Start 2P'"]];
+const FSIZES=[[.85,"Small","小"],[1,"Medium","中"],[1.15,"Large","大"],[1.3,"Extra large","特大"]];
+const applyFont=()=>{const c=$("card"),i=st.design===null?2:st.design,d=DESIGNS[i],f=FONTS[st.font][2];
+  c.style.setProperty("--tf",f||d.font||"Fredoka");c.style.setProperty("--hf",f||"Fredoka");c.style.setProperty("--bf",f&&f!=="'Press Start 2P'"?f:"Andika")};
+const renderFonts=()=>{
+  $("fonts").innerHTML=FONTS.map((f,i)=>`<button class="chip" data-g="font" data-i="${i}" aria-pressed="${st.font===i}"><span class="smp" style="font-family:${f[2]||"Fredoka"},Arial">Party!</span>${f[0]}<small class="zhx">${f[1]}</small></button>`).join("");
+  $("fsizes").innerHTML=FSIZES.map((f,i)=>`<button class="chip" data-g="fsize" data-i="${i}" aria-pressed="${st.fsize===f[0]}"><span style="font-size:${Math.round(14*f[0])}px">Aa</span> ${f[1]}<small class="zhx">${f[2]}</small></button>`).join("")};
+const fit=()=>{const s=$("safe");let k=st.fsize;s.style.setProperty("--k",k);while(s.scrollHeight>s.clientHeight+1&&k>.5){k-=.04;s.style.setProperty("--k",k.toFixed(2))}};
 
-const done=()=>[st.design!==null,st.to.trim()&&st.from.trim(),st.touched2&&st.age!==null,st.time!==null&&st.place!==null,st.acts.length&&st.msgs.length].map(Boolean);
+const done=()=>[st.to&&st.from&&st.cls&&st.no,st.touched2&&st.age!==null,st.time!==null&&st.place!==null,st.acts.length&&st.msgs.length,st.design!==null].map(Boolean);
 const render=()=>{
   setDesign();
   const zh=!document.body.classList.contains("nozh");
   $("invzh").style.display=zh?"":"none";
-  $("cTo").textContent=`Dear ${st.to.trim()||"friend"},`;
+  $("cTo").innerHTML=`<b>Dear</b> ${esc(st.to||"friend")},`;
   const bday=dateTxt(st.m,st.d);
   let f=st.touched2?`My birthday is on <b>${bday}</b>.`:"";
   if(st.age!==null)f+=`${f?"<br>":""}I’m <b>${st.age} years old</b>.`;
@@ -400,13 +527,13 @@ const render=()=>{
   if(st.acts.length)li.push([`Let’s ${joinList(st.acts.map(i=>ACTS[i][0]))}!`,`一起${st.acts.map(i=>ACTS[i][1]).join("、")}吧！`]);
   st.msgs.forEach(i=>li.push(MSGS[i]));
   $("cMsgs").innerHTML=li.length?li.map(m=>`<li>${esc(m[0])}${zh?`<small>${esc(m[1])}</small>`:""}</li>`).join(""):'<li class="empty">Pick activities and messages…</li>';
-  $("cFrom").textContent=st.from.trim()?`From, ${st.from.trim()} ♥`:"";
+  $("cFrom").innerHTML=st.from?`<b>From,</b> ${esc(st.from)} ♥${st.cls||st.no?`<small>${st.cls?`Class ${st.cls}`:""}${st.cls&&st.no?" · ":""}${st.no?`No. ${st.no}`:""}</small>`:""}`:"";
   const d=done();
-  d.forEach((ok,i)=>$("s"+(i+1)).classList.toggle("done",ok));
+  d.forEach((ok,i)=>$("st"+(i+1)).classList.toggle("done",ok));renderNav(d);
   const n=d.filter(Boolean).length;
   $("stars").innerHTML=[0,1,2,3,4].map(i=>`<span class="${i<n?"on":""}">★</span>`).join("");
-  $("status").textContent=n===5?"🎉 5 stars! Your invitation is ready. Take a screenshot and send it to your guest!":`${n} of 5 steps done. Finish all 5 steps to win 5 stars.`;
-  fit();
+  $("status").textContent=n===5?"🎉 5 stars! Your invitation is ready. Click 💾 Save my invitation to keep it!":`${n} of 5 steps done. Finish all 5 steps to win 5 stars.`;
+  applyFont();fit();
 };
 
 document.addEventListener("click",e=>{
@@ -419,14 +546,32 @@ document.addEventListener("click",e=>{
   if(g==="pstk"){const sp=[[20,12],[80,12],[20,88],[80,88],[50,10],[50,90],[16,50],[84,50]][C.stk.length%8];C.stk.push({p:+v,x:sp[0],y:sp[1],s:24});sel=C.stk.length-1}
   if(g==="stk"){const sp=SPOTS[C.stk.length%SPOTS.length];C.stk.push({e:v,x:sp[0],y:sp[1],s:12});sel=C.stk.length-1}
   if(g==="design")st.design=i;
+  if(g==="font")st.font=i;
+  if(g==="fsize")st.fsize=FSIZES[i][0];
   if(g==="age")st.age=i;
   if(g==="place")st.place=i;
   if(g==="act")st.acts=tog(st.acts,i,3);
   if(g==="msg")st.msgs=tog(st.msgs,i,2);
   renderChoices();render();
 });
-$("to").addEventListener("input",e=>{st.to=e.target.value;render()});
-$("from").addEventListener("input",e=>{st.from=e.target.value;render()});
+/* step 1 checks */
+const capName=v=>v.replace(/\s+/g," ").trim().split(" ").map(w=>w?w[0].toUpperCase()+w.slice(1):"").join(" ");
+const mark=(el,fbid,ok,msg)=>{el.classList.toggle("ok",ok===true);el.classList.toggle("bad",ok===false);const f=$(fbid);f.className="fb"+(ok===true?" ok":ok===false?" bad":"");f.textContent=msg};
+const checkName=(id,fbid,key,who)=>{const el=$(id),raw=el.value.trim();
+  if(!raw){st[key]="";mark(el,fbid,null,"");return}
+  if(/^[A-Za-z][A-Za-z '\-]{0,17}$/.test(raw)){const n=capName(raw);st[key]=n;
+    mark(el,fbid,true,raw[0]!==raw[0].toUpperCase()?`✅ OK! Names start with a capital letter: ${n}.`:`✅ Great! ${who}: ${n}`)}
+  else{st[key]="";mark(el,fbid,false,"Write an English name with letters, like Amy. 請用英文字母寫名字。")}};
+const checkCls=()=>{const el=$("cls"),v=el.value.trim();
+  if(!v){st.cls="";mark(el,"fbCls",null,"");return}
+  if(/^\d{3}$/.test(v)){st.cls=v;mark(el,"fbCls",true,`✅ Class ${v}`)}else{st.cls="";mark(el,"fbCls",false,"Write 3 numbers, like 701. 寫三個數字，例如 701。")}};
+const checkNo=()=>{const el=$("no"),v=el.value.trim();
+  if(!v){st.no="";mark(el,"fbNo",null,"");return}
+  if(/^\d{1,2}$/.test(v)&&+v>=1&&+v<=50){st.no=String(+v);mark(el,"fbNo",true,`✅ No. ${+v}`)}else{st.no="";mark(el,"fbNo",false,"Write your seat number, like 10. 寫座號，例如 10。")}};
+$("to").addEventListener("input",()=>{checkName("to","fbTo","to","Your guest");render()});
+$("from").addEventListener("input",()=>{checkName("from","fbFrom","from","Your name");render()});
+$("cls").addEventListener("input",()=>{checkCls();render()});
+$("no").addEventListener("input",()=>{checkNo();render()});
 /* step 3: students type their answers */
 const NUMW={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,seventeen:17,eighteen:18,nineteen:19,twenty:20};
 const norm=v=>v.toLowerCase().trim().replace(/[.!]/g,"").replace(/\s+/g," ").replace(/twenty |thirty /,m=>m.trim()+"-");
@@ -461,22 +606,101 @@ $("pmonth").addEventListener("change",e=>{st.pm=+e.target.value;st.pdTouched=tru
 $("pday").addEventListener("change",e=>{st.pd=+e.target.value;st.pdTouched=true;render()});
 $("ptime").addEventListener("change",e=>{st.time=e.target.value===""?null:+e.target.value;render()});
 $("zh").addEventListener("change",e=>{document.body.classList.toggle("nozh",!e.target.checked);render()});
-$("party").addEventListener("click",()=>{$("card").animate([{transform:"rotate(0)"},{transform:"rotate(-3deg) scale(1.03)"},{transform:"rotate(3deg) scale(1.03)"},{transform:"rotate(0)"}],{duration:700})});
-$("surprise").addEventListener("click",()=>{const r=n=>Math.floor(Math.random()*n);st.design=r(CUST);st.acts=[...ACTS.keys()].sort(()=>Math.random()-.5).slice(0,2);st.msgs=[r(MSGS.length)];renderChoices();render()});
-$("reset").addEventListener("click",()=>{if(C.img)URL.revokeObjectURL(C.img);C=C0();sel=-1;penOn=false;st=fresh();$("to").value="";$("from").value="";["bdD","bdM","ageIn"].forEach(id=>{$(id).value="";$(id).className="blank"+(id==="ageIn"?" short":"")});fb("fb1","","");fb("fb2","","");$("ptime").value="";fillDays();renderChoices();render()});
-$("copy").addEventListener("click",async()=>{
-  const L=["You're invited!",`Dear ${st.to.trim()||"friend"},`,"Please come to my birthday party!"];
-  if(st.touched2)L.push(`My birthday is on ${dateTxt(st.m,st.d)}.`);
-  if(st.age!==null)L.push(`I'm ${st.age} years old.`);
-  if(st.touched2||st.pdTouched)L.push(`Date: ${dateTxt(st.pm,st.pd)}`);
-  if(st.time!==null)L.push(`Time: ${TIMES[st.time]}`);
-  if(st.place!==null)L.push(`Place: ${PLACES[st.place][0]}`);
-  if(st.acts.length)L.push(`Let's ${joinList(st.acts.map(i=>ACTS[i][0]))}!`);
-  st.msgs.forEach(i=>L.push(MSGS[i][0]));
-  if(st.from.trim())L.push(`From, ${st.from.trim()}`);
-  try{await navigator.clipboard.writeText(L.join("\n"));$("status").textContent="Copied! Paste your invitation into a message to send it."}catch(err){$("status").textContent="Copy did not work here. Take a screenshot instead."}
+/* step 5 tabs */
+let tab="design";
+const showTab=t=>{tab=t;document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===t)));["design","words","stickers","draw"].forEach(k=>$("tab-"+k).hidden=k!==t);
+  if(t!=="draw"&&penOn){penOn=false;renderStudio()}};
+document.querySelector(".tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b)showTab(b.dataset.tab)});
+$("ska").addEventListener("click",()=>{C.stk=[];sel=-1;renderStk()});
+/* one step at a time */
+let cur=0,reached=0;
+const TODO=["Fill in all 4 boxes correctly: guest’s name, your name, class and number. 四個格子都要填對。","Answer both questions. 回答兩個問題。","Choose a time and a place. 選擇時間和地點。","Pick at least 1 activity and 1 message. 至少選一個活動和一句邀請的話。","Choose a card design in 🎨 Design. 在「🎨 Design」選一個卡片設計。"];
+const NAMES=["Who is it for?","About my birthday","Party date, time and place","Party fun and messages","Make it pretty!"];
+const donePct=()=>Math.round(20*([st.to,st.from,st.cls,st.no].filter(Boolean).length/4+((st.touched2?1:0)+(st.age!==null?1:0))/2+((st.time!==null?1:0)+(st.place!==null?1:0))/2+((st.acts.length?1:0)+(st.msgs.length?1:0))/2+(st.design!==null?1:0)));
+const renderNav=(d=done())=>{
+  if(d[cur]&&$("hint").classList.contains("bad")){$("hint").textContent="";$("hint").className="hint"}
+  for(let i=0;i<6;i++)$("st"+(i+1)).hidden=i!==cur;
+  const fin=cur===5;
+  $("wtop").innerHTML=fin?`<b>🎉 Finished! 完成了！</b><span class="bar"><span style="width:100%"></span></span><span class="pct">100% done</span>`:`<b>Step ${cur+1} of 5:</b> ${esc(NAMES[cur])}<span class="bar"><span style="width:${donePct()}%"></span></span><span class="pct">${donePct()}% done</span>`;
+  $("dots").innerHTML=NAMES.map((n,i)=>`<button class="dot${i===cur?" cur":""}${d[i]?" ok":""}" data-step="${i}" aria-label="Step ${i+1}: ${esc(n)}" ${i>reached?"disabled":""}>${d[i]&&i!==cur?"✓":i+1}</button>`).join("")+`<button class="dot star${fin?" cur ok":""}" data-step="5" aria-label="Finished invitation" ${d.every(Boolean)&&reached>=5?"":"disabled"}>★</button>`;
+  $("back").disabled=cur===0;
+  $("next").textContent=cur===4?"🎉 Finish":"Next ➜";$("next").hidden=fin;
+};
+const go=i=>{cur=i;reached=Math.max(reached,i);$("hint").textContent="";renderNav();if(i===5)buildFinal();const q=document.querySelector(".quest");if(q.getBoundingClientRect().top<0||window.innerWidth<700)q.scrollIntoView({behavior:"smooth",block:"start"})};
+$("next").addEventListener("click",()=>{
+  if(!done()[cur]){$("hint").className="hint bad";$("hint").textContent="✋ Finish this step first: "+TODO[cur];return}
+  if(cur<4){go(cur+1);return}
+  const n=done().filter(Boolean).length;
+  if(n<5){const j=done().indexOf(false);go(j);$("hint").className="hint bad";$("hint").textContent="✋ One more step to finish: "+TODO[j];return}
+  go(5);
 });
-const ro=new ResizeObserver(()=>{fit();if($("card").classList.contains("custom"))sizeCanvas()});ro.observe($("card"));
+$("back").addEventListener("click",()=>{if(cur>0)go(cur-1)});
+$("dots").addEventListener("click",e=>{const b=e.target.closest(".dot");if(b&&!b.disabled)go(+b.dataset.step)});
+$("reset").addEventListener("click",()=>{cur=0;reached=0;t0=null;if(C.img)URL.revokeObjectURL(C.img);C=C0();sel=-1;penOn=false;st=fresh();["to","from","cls","no"].forEach(id=>{$(id).value="";$(id).classList.remove("ok","bad")});["fbTo","fbFrom","fbCls","fbNo"].forEach(id=>{$(id).textContent="";$(id).className="fb"});["bdD","bdM","ageIn"].forEach(id=>{$(id).value="";$(id).className="blank"+(id==="ageIn"?" short":"")});fb("fb1","","");fb("fb2","","");$("ptime").value="";fillDays();renderChoices();render()});
+/* save the card as a picture */
+const loadLib=()=>window.htmlToImage?Promise.resolve():new Promise((ok,no)=>{const sc=document.createElement("script");sc.src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.13/dist/html-to-image.js";sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)});
+let lastUrl=null;
+/* fonts for the saved picture: fetched by us (latin only), never read from the page's stylesheets */
+const inClaude=(()=>{try{return !!(window.claude&&typeof window.claude.use==="function")}catch(e){return true}})();
+const fontCache={};
+const toData=async u=>{const r=await fetch(u);if(!r.ok)throw 0;const b=await r.blob();return await new Promise((ok,no)=>{const fr=new FileReader();fr.onload=()=>ok(fr.result);fr.onerror=no;fr.readAsDataURL(b)})};
+const fontCSS=async()=>{
+  if(inClaude||location.protocol==="file:")return null;
+  const c=getComputedStyle($("card")),fam=[...new Set([c.getPropertyValue("--tf"),c.getPropertyValue("--hf"),c.getPropertyValue("--bf")].map(f=>f.replace(/['"]/g,"").trim()).filter(Boolean))];
+  const key=fam.join("|");if(key in fontCache)return fontCache[key];
+  try{
+    const q=fam.map(f=>"family="+f.replace(/ /g,"+")+(f==="Fredoka"?":wght@600;700":f==="Andika"||f==="Baloo 2"?":wght@400;700":"")).join("&");
+    const r=await fetch("https://fonts.googleapis.com/css2?"+q+"&display=swap");if(!r.ok)throw 0;
+    const blocks=(await r.text()).split("@font-face").slice(1).map(b=>"@font-face"+b).filter(b=>!/unicode-range/.test(b)||/U\+0000-00FF/i.test(b));
+    let out="";for(const b of blocks){const m=b.match(/url\(([^)]+)\)/);if(!m)continue;out+=b.replace(m[1],await toData(m[1].replace(/['"]/g,"")))+"\n"}
+    return fontCache[key]=out||null;
+  }catch(e){return fontCache[key]=null}
+};
+const fileName=()=>`invitation-${(st.from||"my").replace(/[^A-Za-z0-9]+/g,"-")}${st.cls?"-"+st.cls:""}${st.no?"-"+st.no:""}.png`;
+const makePng=async()=>{if(sel>=0){sel=-1;renderStk()}
+  await loadLib();await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+  const card=$("card"),opt={pixelRatio:Math.max(2,window.devicePixelRatio||1),backgroundColor:"#ffffff",style:{boxShadow:"none",transform:"none",margin:"0"}};
+  const css=await fontCSS();
+  let url;try{url=await htmlToImage.toPng(card,css?{...opt,fontEmbedCSS:css}:{...opt,skipFonts:true})}catch(e){url=await htmlToImage.toPng(card,{...opt,skipFonts:true})}
+  lastUrl=url;return url};
+let finBusy=false,t0=null,lastPraise=-1;
+const PRAISE=[["Wow, {n}! You did it fast!","哇，{n}！你好快就完成了！"],["Excellent, {n}! You are awesome!","太棒了，{n}！你真厲害！"],["Great job, {n}! Your invitation looks amazing!","做得好，{n}！你的邀請卡好漂亮！"],["Well done, {n}! Your English is getting better and better!","做得好，{n}！你的英文越來越好了！"],["Fantastic, {n}! Your guest will love it!","太讚了，{n}！你的客人一定會喜歡！"],["Super, {n}! You are a star!","超棒，{n}！你是一顆閃亮的星星！"],["Amazing work, {n}! I am so proud of you!","{n}，做得太好了！我為你感到驕傲！"]];
+document.addEventListener("input",()=>{if(!t0)t0=Date.now()},{once:true});
+const setPraise=()=>{const n=st.from||"friend";
+  let i=t0&&Date.now()-t0<6*60000?0:1+Math.floor(Math.random()*(PRAISE.length-1));
+  if(i===lastPraise)i=1+(i%(PRAISE.length-1));lastPraise=i;
+  $("finT").textContent=`🎉 Congratulations, ${n}!`;
+  $("praise").textContent=PRAISE[i][0].replace("{n}",n);$("praiseZ").textContent=PRAISE[i][1].replace("{n}",n)};
+const buildFinal=async()=>{setPraise();if(finBusy)return;finBusy=true;
+  const img=$("finImg"),dl=$("finDl"),msg=$("finMsg");img.hidden=true;dl.hidden=true;msg.hidden=false;msg.textContent="Making your invitation picture… 製作圖片中…";
+  try{const url=await makePng();img.src=url;img.hidden=false;dl.href=url;dl.download=fileName();dl.hidden=false;msg.hidden=true}
+  catch(e){msg.textContent="Sorry, the picture could not be made here. Please take a screenshot of your card. 無法製作圖片，請改用截圖。"}
+  finBusy=false};
+$("save").addEventListener("click",async()=>{
+  const box=$("saveBox"),img=$("saveImg"),dl=$("saveDl"),msg=$("saveMsg");
+  box.hidden=false;img.hidden=true;dl.hidden=true;msg.textContent="Making your picture… 製作圖片中…";$("saveX").focus();
+  if(done().filter(Boolean).length<5)msg.textContent="Your card isn’t finished yet, but you can still save it. 卡片還沒完成，但也可以先儲存。";
+  try{
+    const url=await makePng();img.src=url;img.hidden=false;
+    dl.href=url;dl.hidden=false;dl.download=fileName();
+    msg.textContent=done().filter(Boolean).length<5?msg.textContent:"🎉 Here is your invitation! 這是你的邀請卡！";
+  }catch(e){msg.textContent="Sorry, the picture could not be made here. Please take a screenshot instead. 無法製作圖片，請改用截圖。"}
+});
+let dlCap=null;try{if(window.claude&&typeof window.claude.use==="function")window.claude.use("downloads").then(d=>{dlCap=d}).catch(()=>{})}catch(e){}
+const viaClaude=(btn,msgId)=>async e=>{
+  if(!dlCap||!lastUrl)return; /* normal websites: the link downloads by itself */
+  e.preventDefault();const m=$(msgId);m.hidden=false;
+  try{const b=atob(lastUrl.split(",")[1]),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);
+    await dlCap.save({filename:$(btn).download,data:u});m.textContent="✅ Saved! 已儲存！"}
+  catch(err){m.textContent=err&&err.code==="declined"?"Not saved. You can try again. 沒有儲存，可以再試一次。":"Press and hold (or right-click) the picture to save it. 長按（或按右鍵）圖片來儲存。"}
+};
+$("saveDl").addEventListener("click",viaClaude("saveDl","saveMsg"));
+$("finDl").addEventListener("click",e=>{if(!dlCap&&$("finDl").getAttribute("href")==="#")e.preventDefault()});
+$("finDl").addEventListener("click",viaClaude("finDl","finMsg"));
+$("saveX").addEventListener("click",()=>{$("saveBox").hidden=true;$("save").focus()});
+$("saveBox").addEventListener("click",e=>{if(e.target.id==="saveBox")$("saveBox").hidden=true});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("saveBox").hidden)$("saveBox").hidden=true});
+const ro=new ResizeObserver(()=>{fit();sizeCanvas()});ro.observe($("card"));
 
 /* studio controls that are not chips */
 $("studio").addEventListener("change",e=>{
